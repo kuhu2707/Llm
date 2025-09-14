@@ -1,0 +1,47 @@
+TASK 1 - Explore Hugging Face and list 5 different LLMs and their use cases.
+
+1. GPT - Generative Pre-trained Tranformer - OpenAAI
+ - predicts the next word in the sequence 
+ - trainied on massive dataset 
+ - decoder-only tranformer 
+ - excellent in text_generation , handles long-form context 
+ - USE-CASES:
+    - Chatbots 
+    -Creative wrting 
+    - summarization and translation 
+    - code generation 
+
+2 . BERT - Bidirectional Encoder Representations from Transformers -Google 
+  - reads text from both directions simultaneously 
+  - encoder -only tranformer 
+  - pretrained using MLM-masked langauge modeling and NSP-next sentence prediction 
+  - great for sentence-level classification 
+  -USE-CASES:
+     - Sentiment analysis
+     - Search engine query understanding 
+     NER - named entity relationship
+
+3 . LLaMA - large Language Model Meta AL - Meta 
+  -decoder-only tranformer 
+  -comes in diff size(7B , 138B , 70B parametrs)
+  - high performance with fewer parameters 
+  USE-CASES:
+    - builing custom chatboats 
+    - fine-tuned appliactions (finance , healthcare)
+    - retrieval-augmented generation -RAG systems 
+
+4 . BLOOM - BigScience Large Open-science Open -access Multilingual Model 
+  - decoder-only tranformers 
+  - trained by bigscience project(over 1000 researchers )
+  - multilingual (supports 46 natural lang + 13 programming lang)
+  USE-CASES:
+   - machine translatin 
+   - code completion in multiple lang 
+
+5 . Flan-T5 = Fine-Tuned Language Net T5 - Google 
+  - encoder-decoder tranformer 
+  -converts every nlp task into text-to-text transfer transformer 
+  -USE-CASES: 
+     - question answering 
+     -summarization
+     -text-classification 
